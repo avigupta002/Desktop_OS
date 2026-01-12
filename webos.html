@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Mini Web OS</title>
+    <link rel="stylesheet" href="webos.css">
+</head>
+
+<body>
+    <div id="desktop" class="desktop"></div>
+
+    <div class="taskbar">
+        <button id="startBtn" class="start">☰</button>
+        <div id="taskButtons" class="task-buttons"></div>
+        <div style="flex:1"></div>
+        <div id="notifIcon" class="notification">
+            <img src="https://img.icons8.com/ios-filled/50/ffffff/appointment-reminders.png" width="26" />
+        </div>
+        <div class="small" style="color:#fff;margin-right:12px;text-align:right" id="clock">--:--</div>
+    </div>
+
+    <div id="notifBox" class="notif-box">You have new updates!</div>
+
+    <div id="startMenu" class="start-menu hidden">
+        <div class="menu-item" data-app="notes">Notes</div>
+        <div class="menu-item" data-app="calculator">Calculator</div>
+        <div class="menu-item" data-app="gallery">Gallery</div>
+        <div class="menu-item" data-app="browser">Google Chrome</div>
+        <div class="menu-item" data-app="settings">Settings</div>
+        <div class="menu-item" id="lockWallpaper">Random Wallpaper</div>
+    </div>
+
+</body>
+<script src="webos.js"></script>
+</html>
